@@ -56,12 +56,12 @@
 <!--START_SECTION:waka-->
 
 ```txt
-From: 09 November 2024 - To: 28 November 2026
+From: 09 November 2024 - To: 29 November 2026
 
 Total Time: 1,241 hrs 36 mins
 
-Python        930 hrs 36 mins       █████████████████░░░░░░░░   67.50 %
-Other         137 hrs 5 mins        ██▒░░░░░░░░░░░░░░░░░░░░░░   09.94 %
+Python        930 hrs 36 mins       █████████████████░░░░░░░░   67.39 %
+Other         139 hrs 17 mins       ██▓░░░░░░░░░░░░░░░░░░░░░░   10.09 %
 ```
 
 <!--END_SECTION:waka-->
