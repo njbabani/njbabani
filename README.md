@@ -12,6 +12,10 @@
 </p>
 
 
+<p align="center">
+  <a href="https://github.com/yalongwastaken/git-koi"><img src="koi/koi.gif" width="256" alt="My GitHub contribution koi" /></a>
+</p>
+
 <hr>
 
 <h4> 💻 Software I've been using ...</h4>
